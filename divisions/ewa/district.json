@@ -1,0 +1,31 @@
+{
+  "id": "NR_ewa",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ewa",
+    "en": "Ewa",
+    "slug": "ewa"
+  },
+  "code": {
+    "id": "NR_ewa",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.512",
+    "lon": "166.937"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/ewa/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}

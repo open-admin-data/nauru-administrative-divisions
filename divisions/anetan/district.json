@@ -1,0 +1,31 @@
+{
+  "id": "NR_anetan",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Anetan",
+    "en": "Anetan",
+    "slug": "anetan"
+  },
+  "code": {
+    "id": "NR_anetan",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.511",
+    "lon": "166.944"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/anetan/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}

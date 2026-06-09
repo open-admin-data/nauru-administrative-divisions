@@ -1,0 +1,31 @@
+{
+  "id": "NR_anibare",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Anibare",
+    "en": "Anibare",
+    "slug": "anibare"
+  },
+  "code": {
+    "id": "NR_anibare",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.531",
+    "lon": "166.946"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/anibare/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "NR_boe",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Boe",
+    "en": "Boe",
+    "slug": "boe"
+  },
+  "code": {
+    "id": "NR_boe",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.543",
+    "lon": "166.917"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/boe/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}

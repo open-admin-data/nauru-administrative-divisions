@@ -1,0 +1,31 @@
+{
+  "id": "NR_buada",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Buada",
+    "en": "Buada",
+    "slug": "buada"
+  },
+  "code": {
+    "id": "NR_buada",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.535",
+    "lon": "166.927"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/buada/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}

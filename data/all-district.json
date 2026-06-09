@@ -1,0 +1,436 @@
+[
+  {
+    "id": "NR_meneng",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Meneng",
+      "en": "Meneng",
+      "slug": "meneng"
+    },
+    "code": {
+      "id": "NR_meneng",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.546",
+      "lon": "166.94"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/meneng/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_buada",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Buada",
+      "en": "Buada",
+      "slug": "buada"
+    },
+    "code": {
+      "id": "NR_buada",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.535",
+      "lon": "166.927"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/buada/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_anibare",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anibare",
+      "en": "Anibare",
+      "slug": "anibare"
+    },
+    "code": {
+      "id": "NR_anibare",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.531",
+      "lon": "166.946"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/anibare/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_ijuw",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ijuw",
+      "en": "Ijuw",
+      "slug": "ijuw"
+    },
+    "code": {
+      "id": "NR_ijuw",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.518",
+      "lon": "166.951"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/ijuw/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_anabar",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anabar",
+      "en": "Anabar",
+      "slug": "anabar"
+    },
+    "code": {
+      "id": "NR_anabar",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.513",
+      "lon": "166.949"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/anabar/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_anetan",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Anetan",
+      "en": "Anetan",
+      "slug": "anetan"
+    },
+    "code": {
+      "id": "NR_anetan",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.511",
+      "lon": "166.944"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/anetan/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_ewa",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ewa",
+      "en": "Ewa",
+      "slug": "ewa"
+    },
+    "code": {
+      "id": "NR_ewa",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.512",
+      "lon": "166.937"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/ewa/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_baiti",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Baiti",
+      "en": "Baiti",
+      "slug": "baiti"
+    },
+    "code": {
+      "id": "NR_baiti",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.516",
+      "lon": "166.934"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/baiti/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_uaboe",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Uaboe",
+      "en": "Uaboe",
+      "slug": "uaboe"
+    },
+    "code": {
+      "id": "NR_uaboe",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.521",
+      "lon": "166.931"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/uaboe/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_nibok",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nibok",
+      "en": "Nibok",
+      "slug": "nibok"
+    },
+    "code": {
+      "id": "NR_nibok",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.523",
+      "lon": "166.927"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/nibok/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_denigomodu",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Denigomodu",
+      "en": "Denigomodu",
+      "slug": "denigomodu"
+    },
+    "code": {
+      "id": "NR_denigomodu",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.526",
+      "lon": "166.918"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/denigomodu/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_aiwo",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aiwo",
+      "en": "Aiwo",
+      "slug": "aiwo"
+    },
+    "code": {
+      "id": "NR_aiwo",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.536",
+      "lon": "166.914"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/aiwo/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_yaren",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Yaren",
+      "en": "Yaren",
+      "slug": "yaren"
+    },
+    "code": {
+      "id": "NR_yaren",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.548",
+      "lon": "166.921"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/yaren/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  },
+  {
+    "id": "NR_boe",
+    "level": 1,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "Boe",
+      "en": "Boe",
+      "slug": "boe"
+    },
+    "code": {
+      "id": "NR_boe",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-0.543",
+      "lon": "166.917"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/nr/districts/boe/",
+      "api": "https://openadmindata.org/api/nr/"
+    }
+  }
+]

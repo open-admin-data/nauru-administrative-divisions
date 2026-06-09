@@ -1,0 +1,31 @@
+{
+  "id": "NR_ijuw",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ijuw",
+    "en": "Ijuw",
+    "slug": "ijuw"
+  },
+  "code": {
+    "id": "NR_ijuw",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.518",
+    "lon": "166.951"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/ijuw/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}

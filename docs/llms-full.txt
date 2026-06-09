@@ -1,0 +1,39 @@
+# Nauru Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-09. License: CC-BY-4.0.
+
+## Per-District Data Files
+
+- [Meneng](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/meneng.txt) — 
+- [Buada](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/buada.txt) — 
+- [Anibare](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/anibare.txt) — 
+- [Ijuw](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/ijuw.txt) — 
+- [Anabar](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/anabar.txt) — 
+- [Anetan](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/anetan.txt) — 
+- [Ewa](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/ewa.txt) — 
+- [Baiti](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/baiti.txt) — 
+- [Uaboe](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/uaboe.txt) — 
+- [Nibok](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/nibok.txt) — 
+- [Denigomodu](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/denigomodu.txt) — 
+- [Aiwo](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/aiwo.txt) — 
+- [Yaren](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/yaren.txt) — 
+- [Boe](https://github.com/open-admin-data/nauru-administrative-divisions/blob/main/docs/llms-full/boe.txt) — 
+
+## Summary
+
+| District | 
+|---|
+| Meneng | 
+| Buada | 
+| Anibare | 
+| Ijuw | 
+| Anabar | 
+| Anetan | 
+| Ewa | 
+| Baiti | 
+| Uaboe | 
+| Nibok | 
+| Denigomodu | 
+| Aiwo | 
+| Yaren | 
+| Boe | 

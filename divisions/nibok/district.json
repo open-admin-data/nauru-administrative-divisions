@@ -1,0 +1,31 @@
+{
+  "id": "NR_nibok",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nibok",
+    "en": "Nibok",
+    "slug": "nibok"
+  },
+  "code": {
+    "id": "NR_nibok",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.523",
+    "lon": "166.927"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/nibok/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}

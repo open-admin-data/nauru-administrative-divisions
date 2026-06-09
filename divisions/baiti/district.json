@@ -1,0 +1,31 @@
+{
+  "id": "NR_baiti",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Baiti",
+    "en": "Baiti",
+    "slug": "baiti"
+  },
+  "code": {
+    "id": "NR_baiti",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.516",
+    "lon": "166.934"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/baiti/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}

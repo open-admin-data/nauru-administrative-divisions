@@ -1,0 +1,31 @@
+{
+  "id": "NR_uaboe",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Uaboe",
+    "en": "Uaboe",
+    "slug": "uaboe"
+  },
+  "code": {
+    "id": "NR_uaboe",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.521",
+    "lon": "166.931"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/uaboe/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}

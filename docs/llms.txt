@@ -1,0 +1,76 @@
+# Nauru Administrative Divisions
+
+> Open dataset of Nauru's administrative hierarchy:
+> 14 districts.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total districts: 14
+- Coordinates: included (all levels)
+- Last updated: 2026-06-09
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/data/all-district.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/data/schema.json)
+
+## Browse by District
+
+- [Meneng](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/meneng/) — 
+- [Buada](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/buada/) — 
+- [Anibare](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/anibare/) — 
+- [Ijuw](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/ijuw/) — 
+- [Anabar](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/anabar/) — 
+- [Anetan](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/anetan/) — 
+- [Ewa](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/ewa/) — 
+- [Baiti](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/baiti/) — 
+- [Uaboe](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/uaboe/) — 
+- [Nibok](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/nibok/) — 
+- [Denigomodu](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/denigomodu/) — 
+- [Aiwo](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/aiwo/) — 
+- [Yaren](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/yaren/) — 
+- [Boe](https://github.com/open-admin-data/nauru-administrative-divisions/tree/main/divisions/boe/) — 
+
+## Per-District Full Data
+
+- [Meneng](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/meneng.txt)
+- [Buada](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/buada.txt)
+- [Anibare](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/anibare.txt)
+- [Ijuw](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/ijuw.txt)
+- [Anabar](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/anabar.txt)
+- [Anetan](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/anetan.txt)
+- [Ewa](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/ewa.txt)
+- [Baiti](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/baiti.txt)
+- [Uaboe](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/uaboe.txt)
+- [Nibok](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/nibok.txt)
+- [Denigomodu](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/denigomodu.txt)
+- [Aiwo](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/aiwo.txt)
+- [Yaren](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/yaren.txt)
+- [Boe](https://raw.githubusercontent.com/open-admin-data/nauru-administrative-divisions/main/docs/llms-full/boe.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (district)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Nauru Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/nauru-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

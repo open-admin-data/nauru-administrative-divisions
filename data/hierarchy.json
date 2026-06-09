@@ -1,0 +1,173 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/nr/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/nauru-administrative-divisions",
+  "data": [
+    {
+      "id": "NR_meneng",
+      "name": {
+        "local": "Meneng",
+        "en": "Meneng",
+        "slug": "meneng"
+      },
+      "code": {
+        "id": "NR_meneng",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_buada",
+      "name": {
+        "local": "Buada",
+        "en": "Buada",
+        "slug": "buada"
+      },
+      "code": {
+        "id": "NR_buada",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_anibare",
+      "name": {
+        "local": "Anibare",
+        "en": "Anibare",
+        "slug": "anibare"
+      },
+      "code": {
+        "id": "NR_anibare",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_ijuw",
+      "name": {
+        "local": "Ijuw",
+        "en": "Ijuw",
+        "slug": "ijuw"
+      },
+      "code": {
+        "id": "NR_ijuw",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_anabar",
+      "name": {
+        "local": "Anabar",
+        "en": "Anabar",
+        "slug": "anabar"
+      },
+      "code": {
+        "id": "NR_anabar",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_anetan",
+      "name": {
+        "local": "Anetan",
+        "en": "Anetan",
+        "slug": "anetan"
+      },
+      "code": {
+        "id": "NR_anetan",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_ewa",
+      "name": {
+        "local": "Ewa",
+        "en": "Ewa",
+        "slug": "ewa"
+      },
+      "code": {
+        "id": "NR_ewa",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_baiti",
+      "name": {
+        "local": "Baiti",
+        "en": "Baiti",
+        "slug": "baiti"
+      },
+      "code": {
+        "id": "NR_baiti",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_uaboe",
+      "name": {
+        "local": "Uaboe",
+        "en": "Uaboe",
+        "slug": "uaboe"
+      },
+      "code": {
+        "id": "NR_uaboe",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_nibok",
+      "name": {
+        "local": "Nibok",
+        "en": "Nibok",
+        "slug": "nibok"
+      },
+      "code": {
+        "id": "NR_nibok",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_denigomodu",
+      "name": {
+        "local": "Denigomodu",
+        "en": "Denigomodu",
+        "slug": "denigomodu"
+      },
+      "code": {
+        "id": "NR_denigomodu",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_aiwo",
+      "name": {
+        "local": "Aiwo",
+        "en": "Aiwo",
+        "slug": "aiwo"
+      },
+      "code": {
+        "id": "NR_aiwo",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_yaren",
+      "name": {
+        "local": "Yaren",
+        "en": "Yaren",
+        "slug": "yaren"
+      },
+      "code": {
+        "id": "NR_yaren",
+        "iso": null
+      }
+    },
+    {
+      "id": "NR_boe",
+      "name": {
+        "local": "Boe",
+        "en": "Boe",
+        "slug": "boe"
+      },
+      "code": {
+        "id": "NR_boe",
+        "iso": null
+      }
+    }
+  ]
+}

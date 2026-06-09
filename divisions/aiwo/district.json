@@ -1,0 +1,31 @@
+{
+  "id": "NR_aiwo",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Aiwo",
+    "en": "Aiwo",
+    "slug": "aiwo"
+  },
+  "code": {
+    "id": "NR_aiwo",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-0.536",
+    "lon": "166.914"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/nr/districts/aiwo/",
+    "api": "https://openadmindata.org/api/nr/"
+  }
+}
